@@ -1,0 +1,54 @@
+2026-05-19 13:54:15,994  INFO      Key pair generated for 'ca' -> keys\ca_private.pem / keys\ca_public.pem
+2026-05-19 13:55:16,984  INFO      Key pair generated for 'alice' -> keys\alice_private.pem / keys\alice_public.pem
+2026-05-19 13:56:56,482  INFO      Message signed. Signature written to sig.bin
+2026-05-19 13:57:32,050  INFO      Signature VALID for message using key keys/alice_public.pem
+2026-05-19 14:05:42,849  INFO      Key pair generated for 'ca' -> C:\Users\beleg\AppData\Local\Temp\tmp9nndy6is\ca_private.pem / C:\Users\beleg\AppData\Local\Temp\tmp9nndy6is\ca_public.pem
+2026-05-19 14:05:42,959  INFO      Key pair generated for 'alice' -> C:\Users\beleg\AppData\Local\Temp\tmp9nndy6is\alice_private.pem / C:\Users\beleg\AppData\Local\Temp\tmp9nndy6is\alice_public.pem
+2026-05-19 14:05:43,074  INFO      Certificate issued for 'expired_alice', expires 2026-05-18
+2026-05-19 14:05:43,093  WARNING   Certificate C:\Users\beleg\AppData\Local\Temp\tmp9nndy6is/certs/expired_alice.cert.json has EXPIRED (expired 2026-05-18)
+2026-05-19 14:05:43,166  INFO      Key pair generated for 'ca' -> C:\Users\beleg\AppData\Local\Temp\tmp1g68v234\ca_private.pem / C:\Users\beleg\AppData\Local\Temp\tmp1g68v234\ca_public.pem
+2026-05-19 14:05:43,349  INFO      Key pair generated for 'alice' -> C:\Users\beleg\AppData\Local\Temp\tmp1g68v234\alice_private.pem / C:\Users\beleg\AppData\Local\Temp\tmp1g68v234\alice_public.pem
+2026-05-19 14:05:43,490  INFO      Certificate issued for 'alice', expires 2027-05-19
+2026-05-19 14:05:43,524  INFO      Certificate for 'alice' is VALID
+2026-05-19 14:05:43,854  INFO      Key pair generated for 'ca' -> C:\Users\beleg\AppData\Local\Temp\tmpbafah1wy\ca_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpbafah1wy\ca_public.pem
+2026-05-19 14:05:43,964  INFO      Key pair generated for 'alice' -> C:\Users\beleg\AppData\Local\Temp\tmpbafah1wy\alice_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpbafah1wy\alice_public.pem
+2026-05-19 14:05:44,088  INFO      Certificate issued for 'tampered_alice', expires 2027-05-19
+2026-05-19 14:05:44,204  WARNING   Certificate C:\Users\beleg\AppData\Local\Temp\tmpbafah1wy/certs/tampered_alice.cert.json has an INVALID CA signature
+2026-05-19 14:05:44,297  INFO      Key pair generated for 'secure_user' -> C:\Users\beleg\AppData\Local\Temp\tmpzutsy7r8\secure_user_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpzutsy7r8\secure_user_public.pem
+2026-05-19 14:05:44,415  INFO      Key pair generated for 'test_user' -> C:\Users\beleg\AppData\Local\Temp\tmp3jn0g9jc\test_user_private.pem / C:\Users\beleg\AppData\Local\Temp\tmp3jn0g9jc\test_user_public.pem
+2026-05-19 14:05:44,538  INFO      Key pair generated for 'locked' -> C:\Users\beleg\AppData\Local\Temp\tmp1_vbbqiw\locked_private.pem / C:\Users\beleg\AppData\Local\Temp\tmp1_vbbqiw\locked_public.pem
+2026-05-19 14:05:44,630  INFO      Key pair generated for 'signer' -> C:\Users\beleg\AppData\Local\Temp\tmp1dfknpy3\signer_private.pem / C:\Users\beleg\AppData\Local\Temp\tmp1dfknpy3\signer_public.pem
+2026-05-19 14:05:44,795  INFO      Message signed. Signature written to C:\Users\beleg\AppData\Local\Temp\tmp1dfknpy3/sig.bin
+2026-05-19 14:05:44,835  WARNING   Signature INVALID for message using key C:\Users\beleg\AppData\Local\Temp\tmp1dfknpy3/signer_public.pem
+2026-05-19 14:05:45,038  INFO      Key pair generated for 'signer' -> C:\Users\beleg\AppData\Local\Temp\tmpapciyxo3\signer_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpapciyxo3\signer_public.pem
+2026-05-19 14:05:45,116  INFO      Message signed. Signature written to C:\Users\beleg\AppData\Local\Temp\tmpapciyxo3/sig.bin
+2026-05-19 14:05:45,147  INFO      Signature VALID for message using key C:\Users\beleg\AppData\Local\Temp\tmpapciyxo3/signer_public.pem
+2026-05-19 14:05:45,215  INFO      Key pair generated for 'signer' -> C:\Users\beleg\AppData\Local\Temp\tmpn5694i6k\signer_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpn5694i6k\signer_public.pem
+2026-05-19 14:05:45,311  INFO      Key pair generated for 'other' -> C:\Users\beleg\AppData\Local\Temp\tmpn5694i6k\other_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpn5694i6k\other_public.pem
+2026-05-19 14:05:45,460  INFO      Message signed. Signature written to C:\Users\beleg\AppData\Local\Temp\tmpn5694i6k/sig.bin
+2026-05-19 14:05:45,488  WARNING   Signature INVALID for message using key C:\Users\beleg\AppData\Local\Temp\tmpn5694i6k/other_public.pem
+2026-05-22 13:30:13,158  INFO      Key pair generated for 'ca' -> C:\Users\beleg\AppData\Local\Temp\tmprhzh08bp\ca_private.pem / C:\Users\beleg\AppData\Local\Temp\tmprhzh08bp\ca_public.pem
+2026-05-22 13:30:13,531  INFO      Key pair generated for 'alice' -> C:\Users\beleg\AppData\Local\Temp\tmprhzh08bp\alice_private.pem / C:\Users\beleg\AppData\Local\Temp\tmprhzh08bp\alice_public.pem
+2026-05-22 13:30:14,185  INFO      Certificate issued for 'expired_alice', expires 2026-05-21
+2026-05-22 13:30:14,232  WARNING   Certificate C:\Users\beleg\AppData\Local\Temp\tmprhzh08bp/certs/expired_alice.cert.json has EXPIRED (expired 2026-05-21)
+2026-05-22 13:30:14,362  INFO      Key pair generated for 'ca' -> C:\Users\beleg\AppData\Local\Temp\tmpktnw3dqb\ca_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpktnw3dqb\ca_public.pem
+2026-05-22 13:30:14,780  INFO      Key pair generated for 'alice' -> C:\Users\beleg\AppData\Local\Temp\tmpktnw3dqb\alice_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpktnw3dqb\alice_public.pem
+2026-05-22 13:30:15,038  INFO      Certificate issued for 'alice', expires 2027-05-22
+2026-05-22 13:30:15,095  INFO      Certificate for 'alice' is VALID
+2026-05-22 13:30:15,291  INFO      Key pair generated for 'ca' -> C:\Users\beleg\AppData\Local\Temp\tmplinh68cj\ca_private.pem / C:\Users\beleg\AppData\Local\Temp\tmplinh68cj\ca_public.pem
+2026-05-22 13:30:15,512  INFO      Key pair generated for 'alice' -> C:\Users\beleg\AppData\Local\Temp\tmplinh68cj\alice_private.pem / C:\Users\beleg\AppData\Local\Temp\tmplinh68cj\alice_public.pem
+2026-05-22 13:30:15,756  INFO      Certificate issued for 'tampered_alice', expires 2027-05-22
+2026-05-22 13:30:16,319  WARNING   Certificate C:\Users\beleg\AppData\Local\Temp\tmplinh68cj/certs/tampered_alice.cert.json has an INVALID CA signature
+2026-05-22 13:30:16,616  INFO      Key pair generated for 'secure_user' -> C:\Users\beleg\AppData\Local\Temp\tmp4kg9x1ct\secure_user_private.pem / C:\Users\beleg\AppData\Local\Temp\tmp4kg9x1ct\secure_user_public.pem
+2026-05-22 13:30:17,060  INFO      Key pair generated for 'test_user' -> C:\Users\beleg\AppData\Local\Temp\tmpoysjbkar\test_user_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpoysjbkar\test_user_public.pem
+2026-05-22 13:30:17,338  INFO      Key pair generated for 'locked' -> C:\Users\beleg\AppData\Local\Temp\tmpe685fdab\locked_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpe685fdab\locked_public.pem
+2026-05-22 13:30:17,695  INFO      Key pair generated for 'signer' -> C:\Users\beleg\AppData\Local\Temp\tmpsgwmsun_\signer_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpsgwmsun_\signer_public.pem
+2026-05-22 13:30:18,370  INFO      Message signed. Signature written to C:\Users\beleg\AppData\Local\Temp\tmpsgwmsun_/sig.bin
+2026-05-22 13:30:18,446  WARNING   Signature INVALID for message using key C:\Users\beleg\AppData\Local\Temp\tmpsgwmsun_/signer_public.pem
+2026-05-22 13:30:18,747  INFO      Key pair generated for 'signer' -> C:\Users\beleg\AppData\Local\Temp\tmpxx1o81kg\signer_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpxx1o81kg\signer_public.pem
+2026-05-22 13:30:18,986  INFO      Message signed. Signature written to C:\Users\beleg\AppData\Local\Temp\tmpxx1o81kg/sig.bin
+2026-05-22 13:30:19,061  INFO      Signature VALID for message using key C:\Users\beleg\AppData\Local\Temp\tmpxx1o81kg/signer_public.pem
+2026-05-22 13:30:19,177  INFO      Key pair generated for 'signer' -> C:\Users\beleg\AppData\Local\Temp\tmpj384w_cb\signer_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpj384w_cb\signer_public.pem
+2026-05-22 13:30:19,425  INFO      Key pair generated for 'other' -> C:\Users\beleg\AppData\Local\Temp\tmpj384w_cb\other_private.pem / C:\Users\beleg\AppData\Local\Temp\tmpj384w_cb\other_public.pem
+2026-05-22 13:30:19,768  INFO      Message signed. Signature written to C:\Users\beleg\AppData\Local\Temp\tmpj384w_cb/sig.bin
+2026-05-22 13:30:19,878  WARNING   Signature INVALID for message using key C:\Users\beleg\AppData\Local\Temp\tmpj384w_cb/other_public.pem
